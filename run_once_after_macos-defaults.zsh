@@ -74,6 +74,9 @@ defaults write com.apple.finder "ShowExternalHardDrivesOnDesktop" -bool "false"
 # Hide removable media on the desktop
 defaults write com.apple.finder "ShowRemovableMediaOnDesktop" -bool "false"
 
+# Column auto sizing in Finder
+defaults write com.apple.finder "_FXEnableColumnAutoSizing" -bool "true"
+
 killall Finder
 
 
