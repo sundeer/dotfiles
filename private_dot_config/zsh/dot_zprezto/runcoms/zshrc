@@ -76,7 +76,7 @@ diskusage() {
 eval "$(starship init zsh)"
 
 ### Zoxide
-eval "$(zoxide init zsh)"
+eval "$(zoxide init --cmd j zsh)"
 
 ### Direnv
 eval "$(direnv hook zsh)" 
